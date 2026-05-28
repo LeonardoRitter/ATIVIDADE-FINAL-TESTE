@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Área Quadrada</title>
+</head>
+<body>
+    <h1>Calculadora de Área Quadrada</h1>
+
+    <label>Base:</label>
+    <input type="number" id="base">
+    <br><br>
+
+    <label>Altura:</label>
+    <input type="number" id="altura">
+    <br><br>
+
+    <button onclick="calcularArea()">Calcular Área</button>
+    <button onclick="limpar()">C</button>
+
+    <br><br>
+    <div id="resultado"></div>
+
+    <br>
+    <button onclick="testeUnitario()">Teste Unitário</button>
+    <button onclick="testeComponente()">Teste de Componente</button>
+
+    <br><br>
+    <div id="resultado-testes"></div>
+
+    <script src="script.js"></script>
+    <script src="testes.js"></script>
+</body>
+</html>
